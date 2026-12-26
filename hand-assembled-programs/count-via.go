@@ -15,7 +15,7 @@ func main() {
 	// Instructions go here
 	rom := []byte{
 		0xa9, 0xff,			// lda #$ff       ; set DDRB to output
-		0x8d, 0x02, 0x60,	// sta $6002
+		0x8d, 0x03, 0x60,	// sta $6002
 
 		0xd8,               // cld
 		0x18,               // clc
@@ -23,7 +23,7 @@ func main() {
 		0xa9, 0x00,			// lda #$00       
 
 		// loop:
-		0x8d, 0x00, 0x60,	// sta $6000
+		0x8d, 0x01, 0x60,	// sta $6000
 		0x69, 0x01,         // adc #$01
 		0x4c, 0x09, 0x80,   // jmp $8009      ; jump to loop
 	}
