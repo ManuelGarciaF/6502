@@ -86,7 +86,7 @@ void setup(void)
     PORTC |= _BV(WE_BIT);
     DDRC |= _BV(WE_BIT);
 
-    Serial.begin(1000000);
+    Serial.begin(115200);
     Serial.setTimeout(100); // Lower timeout to 100ms.
 
     SPI.begin();

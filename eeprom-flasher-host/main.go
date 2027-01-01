@@ -11,7 +11,7 @@ import (
 )
 
 var serialMode = serial.Mode{
-	BaudRate: 1000000,
+	BaudRate: 115200,
 }
 
 func main() {
